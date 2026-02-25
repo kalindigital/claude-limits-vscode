@@ -1,0 +1,71 @@
+{
+  "name": "claude-limits",
+  "displayName": "Claude Limits Monitor",
+  "description": "Monitore seus limites de uso do Claude AI diretamente no VSCode via OAuth PKCE",
+  "version": "0.0.1",
+  "publisher": "guilhermesantos",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "claude-limits.login",
+        "title": "Claude: Fazer Login"
+      },
+      {
+        "command": "claude-limits.logout",
+        "title": "Claude: Fazer Logout"
+      },
+      {
+        "command": "claude-limits.refresh",
+        "title": "Claude: Atualizar Limites"
+      },
+      {
+        "command": "claude-limits.showDetails",
+        "title": "Claude: Ver Detalhes dos Limites"
+      },
+      {
+        "command": "claude-limits.showLogs",
+        "title": "Claude: Ver Logs de Debug"
+      }
+    ],
+    "configuration": {
+      "title": "Claude Limits Monitor",
+      "properties": {
+        "claude-limits.apiUrl": {
+          "type": "string",
+          "default": "https://claude.ai/api/usage_status",
+          "description": "Endpoint interno do claude.ai para buscar limites de uso"
+        },
+        "claude-limits.refreshInterval": {
+          "type": "number",
+          "default": 60,
+          "minimum": 10,
+          "maximum": 3600,
+          "description": "Intervalo de atualização dos limites em segundos"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "build": "esbuild src/extension.ts --bundle --outfile=out/extension.js --external:vscode --platform=node --format=cjs --sourcemap"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.7.1",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.3.0"
+  }
+}

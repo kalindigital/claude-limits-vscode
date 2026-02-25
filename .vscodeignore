@@ -1,0 +1,8 @@
+node_modules/**
+src/**
+.vscode/**
+tsconfig.json
+*.map
+.gitignore
+TAREFAS.md
+PLANO_IMPLEMENTACAO.md
