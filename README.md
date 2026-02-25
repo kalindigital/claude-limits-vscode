@@ -22,7 +22,7 @@ Extensão para **VS Code** e **Cursor** que exibe seus limites de uso do Claude 
 
 ### Instalar via VSIX (recomendado)
 
-1. Baixe o arquivo `claude-limits-0.0.1.vsix` na [página de releases](../../releases/latest)
+1. Baixe o arquivo `claude-limits-0.0.1.vsix` na [página de releases](https://github.com/kalindigital/claude-limits-vscode/releases/latest)
 2. No VS Code / Cursor: `Cmd+Shift+P` → **Extensions: Install from VSIX...**
 3. Selecione o arquivo baixado
 

@@ -4,6 +4,11 @@
   "description": "Monitore seus limites de uso do Claude AI diretamente no VSCode via OAuth PKCE",
   "version": "0.0.1",
   "publisher": "guilhermesantos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kalindigital/claude-limits-vscode.git"
+  },
+  "homepage": "https://github.com/kalindigital/claude-limits-vscode#readme",
   "engines": {
     "vscode": "^1.85.0"
   },
